@@ -100,20 +100,22 @@ Today, my main focus is Python backend development, AI integration and business 
     <td><img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&amp;logo=stripe&amp;logoColor=white" alt="Stripe" /> <img src="https://img.shields.io/badge/Google%20Calendar-4285F4?style=flat-square&amp;logo=googlecalendar&amp;logoColor=white" alt="Google Calendar" /> <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /><br />Stripe · Getnet · Google APIs · AEMET · SIGPAC · External REST APIs</td>
   </tr>
 </table>Engineering workflow
-```mermaid
-flowchart LR
-    A[Understand] --> B[Design]
-    B --> C[Implement]
-    C --> D[Validate]
-    D --> E[Deploy]
-    E --> F[Maintain]
-    F -.->|Feedback| A
-    classDef stage fill:#164E63,stroke:#2DD4BF,color:#FFFFFF
-    class A,B,C,D,E,F stage
-```
-I prioritize business requirements before implementation, modular responsibilities over unnecessary complexity, and controlled changes over rushed deployments.
+My development process is driven by business requirements, technical feasibility, maintainability and production reliability.
+Phase	Approach
+01 · Discovery	Understand business needs, operational processes and project requirements.
+02 · Architecture	Define system structure, responsibilities, data models and infrastructure requirements.
+03 · Development	Implement modular solutions following SOLID, KISS and DRY principles.
+04 · Validation	Conduct code reviews, automated testing, end-to-end testing and security assessments appropriate to the project.
+05 · Deployment	Manage environment configuration, database migrations, preventive backups and controlled releases.
+06 · Maintenance	Monitor applications, update dependencies and improve functionality based on real business needs.
 
-My workflow includes code review, automated and end-to-end testing, migration backups, and verification of AI-assisted changes against requirements and documentation.
+
+AI-assisted engineering
+I use AI coding agents such as Codex and Claude to accelerate technical research, implementation and code analysis.
+
+Architectural decisions, requirement definition, code validation and production releases remain under my direct responsibility. I verify AI-assisted changes against official documentation, project requirements and existing functionality before deployment.
+
+I prioritize business value, maintainability, security and infrastructure efficiency over unnecessary technical complexity.
 <details>
 <summary><b>Education &amp; professional development</b></summary>
 Conquer Blocks — ongoing software development training
